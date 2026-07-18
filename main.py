@@ -20,8 +20,8 @@ cm_label.place(x=60, y=80)
 cm_entry = Entry(width=15, font=("Arial", 10))
 cm_entry.place(x=70, y=100)
 
-result_label = Label(text="", font=("Arial", 10))   # başta boş
-result_label.place(x=60, y=180)
+result_label = Label(text="", font=("Arial", 10),wraplength=200, justify="center")   # başta boş
+result_label.place(relx=0.5, y=180, anchor=CENTER)
 
 def button_clicked():
     try:
